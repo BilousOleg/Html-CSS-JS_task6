@@ -1,20 +1,20 @@
 /**
  * Function gets user object and logs its properties (key: value) to console
  * Uses user object, which defined in first-exercise branch
- * @param {object} user // Object value with properties to get
+ * @param {object} object // Object value with properties to get
  * @returns {void}
  */
-function getProperties(user) {
-  for (const key in user) {
+function getProperties(object) {
+  for (const key in object) {
     // Не знаю, чи потрібно було виводити внутрішні властивості об'єктів-властивостей user'а, але додав
-    if (typeof user[key] === 'object') {
+    if (typeof object[key] === 'object') {
       console.group(`${key}:`);
-      for (const innerKey in user[key]) {
-        console.log(`    ${innerKey}: ${user[key][innerKey]}`);
+      for (const innerKey in object[key]) {
+        console.log(`    ${innerKey}: ${object[key][innerKey]}`);
       }
       console.groupEnd();
     } else {
-      console.log(`${key}: ${user[key]}`);
+      console.log(`${key}: ${object[key]}`);
     }
   }
 }
